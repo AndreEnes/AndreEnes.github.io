@@ -37,7 +37,7 @@ The job runtime on BMW's Heart of Joy, a Classic AUTOSAR ECU built around an Inf
 
 #### Edge Computing & WebAssembly Platform
 
-*September 2025 – Present*
+*September 2025 – November 2026*
 
 A hardware-agnostic C++14 and POSIX [framework](/projects/runtime/) that orchestrates sandboxed WebAssembly workloads across several ECU architectures. It is **deployed on every BMW [Neue Klasse](https://www.bmwgroup.com/en/company/neue-klasse.html) vehicle**.
 

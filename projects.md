@@ -11,7 +11,7 @@ nav_order: 2
 - **[Metrics on an AUTOSAR ECU](metrics/)** *(2026 to present)*  
   A per-job metrics service for the job runtime on BMW's Heart of Joy, taken over from a team in China, validated on the ECU with hardware-in-the-loop tests.
 
-- **[A Portable Job Runtime for Vehicle ECUs](runtime/)** *(2025 to present)*  
+- **[A Portable Job Runtime for Vehicle ECUs](runtime/)** *(2025 to 2026)*  
   The C++ core that installs, validates and runs data collection jobs across different vehicle ECUs.
 
 - **[In-Vehicle Data Collection Jobs](jobs/)** *(2024 to 2025)*  

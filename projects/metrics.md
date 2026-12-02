@@ -8,7 +8,7 @@ nav_order: 15
 
 ## Metrics on an AUTOSAR ECU
 
-In 2026 my team took over the job runtime on BMW's [Heart of Joy](https://www.bmw.pt/pt/more-bmw/technology-and-innovation/bmw-heart-of-joy.html), a Classic AUTOSAR ECU. A team in China had built it to do the same work as [the core I work on](../runtime/). Unlike the Linux, QNX and Android ECUs the core runs on, the Heart of Joy is built around an Infineon AURIX microcontroller, so there is much less memory and CPU time to work with.
+In 2026 my team took over the job runtime on BMW's [Heart of Joy](https://www.bmw.pt/pt/more-bmw/technology-and-innovation/bmw-heart-of-joy.html), a Classic AUTOSAR ECU. A team in China had built it to do the same work as [the core I worked on](../runtime/). Unlike the Linux, QNX and Android ECUs the core runs on, the Heart of Joy is built around an Infineon AURIX microcontroller, so there is much less memory and CPU time to work with.
 
 ### The Metrics Service
 

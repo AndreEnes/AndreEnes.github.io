@@ -8,7 +8,7 @@ nav_order: 17
 
 ## A Portable Job Runtime for Vehicle ECUs
 
-Since 2025 I have worked on the C++ runtime core behind BMW's Crowd Data Collector, the part that installs, validates and executes [data collection jobs](../jobs/) on vehicle ECUs. The core ships in every vehicle of BMW's [Neue Klasse](https://www.bmwgroup.com/en/company/neue-klasse.html).
+From 2025 to 2026 I worked on the C++ runtime core behind BMW's Crowd Data Collector, the part that installs, validates and executes [data collection jobs](../jobs/) on vehicle ECUs. The core ships in every vehicle of BMW's [Neue Klasse](https://www.bmwgroup.com/en/company/neue-klasse.html).
 
 > This is a high-level description of the work. It intentionally omits proprietary interfaces, identifiers, and vehicle data.
 
